@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClearUnit — Instant Precision Unit Converter</title>
+    <meta
+      name="description"
+      content="Free, instant bidirectional unit converter for length, weight, temperature, area, cooking volume, speed, data storage, time, and pressure/energy."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ClearUnit" />
+    <meta property="og:title" content="ClearUnit — Instant Precision Unit Converter" />
+    <meta
+      property="og:description"
+      content="Free, instant bidirectional unit converter for length, weight, temperature, area, cooking volume, speed, data storage, time, and pressure/energy."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ClearUnit — Instant Precision Unit Converter" />
+    <meta
+      name="twitter:description"
+      content="Free, instant bidirectional unit converter for length, weight, temperature, area, cooking volume, speed, data storage, time, and pressure/energy."
+    />
+    <link rel="canonical" href="https://clearunit.app/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('clearunit_theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAF9F6] text-[#1E242B] dark:bg-[#1B1F24] dark:text-[#E6E8EB] antialiased selection:bg-[#D9EFE5] selection:text-[#1E242B] dark:selection:bg-[#2F7A78]/40 dark:selection:text-[#E6E8EB]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
